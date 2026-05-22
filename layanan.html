@@ -8,40 +8,118 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
-
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap%22 rel="
+        stylesheet>
 </head>
+
 <body>
-    <!-- awal header -->
-     <header>
-        <h1>🎓SILA</h1>
-        <P>Sistem Informasi Layanan Akademik</P>
+    <!-- Awal Header -->
+    <header>
+        <h1>🎓 SILA</h1>
+        <p class="subtitle">Sistem Informasi Layanan Akademik</p>
         <nav>
-            <a href="index.html">Beranda</a>
-            <a href="layanan.html">Ajukan Layanan</a>
-            <a href="riwayat.html">Riwayat</a>
+            <ul class="nav-menu">
+                <li><a href="indexxx.html">Beranda</a></li>
+                <li><a href="layanan.html" class='active'>Ajukan Layanan</a></li>
+                <li><a href="riwayat.html">Riwayat</a></li>
+            </ul>
         </nav>
-     </header>   
-     <hr>
-     <!-- akhir header -->
+    </header>
+    <hr>
+    <!-- Akhir Header -->
 
-     <!-- awal main -->
+    <!-- Awal Main -->
     <main>
-        <h2>Menu Layanan - <em>COMING SOON</em></h2>
-    </main>
-      <!-- akhir main -->
 
-      <!-- awal footer -->
-       <footer>
-        <p>SILA</b> - Sistem Informasi Layanan Akademik</p>
-        <p><b>platform digital untuk pengajuan layanan akademik mahasiswa</b></p>
+        <h1>Ajukan Layanan Akademik</h1>
+        <form action="#" method="post" target="_self" class="form-card">
+            <fieldset>
+                <legend>Data Pengajuan</legend>
+
+
+                <!-- Nama -->
+                <div class="form-group">
+                    <label for="namalengkap">Nama Lengkap</label>
+                    <input type="text" id="namalengkap" name="namalengkap" placeholder="Masukkan Nama Anda" required>
+
+                </div>
+
+                <!-- Nim dan Prodi -->
+                <div class="form-row">
+                    <!-- Nim -->
+                    <div class="form-group">
+                        <label for="Nim">NIM</label>
+                        <input type="text" id="nim" name="nim" placeholder="Contoh: 2411215463" required>
+                    </div>
+
+                    <!-- prodi -->
+                    <div class="form-group">
+                        <label for="prodi">Program Studi</label>
+                        <select>
+                            <option value="">- Pilih Program Studi -</option>
+                            <option value="Sistem Informasi">Sistem Informasi</option>
+                            <option value="Teknik Informatika">Teknik Informatika</option>
+                            <option value="Teknologi Informasi">Teknologi Informasi</option>
+                            <option value="Manajemen">Manajemen</option>
+                            <option value="Akutansi">Akutansi</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- layanan dan tanggal -->
+                <div class="form-row">
+
+                    <div class="form-row">
+                        <label for="layanan">Jenis Layanan</label>
+                        <select id="layanan" name="layanan" required>
+                            <option value="">- Jenis Layanan -</option>
+                            <option value="SKA">Surat Aktif Sekolah</option>
+                            <option value="CAK">Cuti Akademik</option>
+                            <option value="TNM">Transkip Akademik</option>
+                            <option value="PDA">Perubahan Data</option>
+                        </select>
+
+
+                        <div class="form-group">
+                            <label for="tanggal">Tanggal Pengajuan</label>
+                            <input type="data" id="tanggal" name="tanggal" required>
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+                        <label for="keterangan">Keterangan (opsional)</label>
+                        <textarea id="keterangan" name="keterangan" rows="3"
+                            placeholder="Jelaskan alasan pengajuan Anda..."></textarea>
+                    </div> 
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">🚀 Ajukan Sekarang</button>
+                        <button type="reset" class="btn btn-outline">↺ Reset</button>
+                    </div>
+            </fieldset>
+        </form>
+
+
+    </main>
+    <!-- akhir Main -->
+
+    <!-- awal footer -->
+    <footer>
+        <p><b>SILA</b> - Sistem Informasi Layanan Akademik</p>
+        <p><b>Platform Digital untuk pengajuan layanan akademik mahasiswa</b></p>
         <p>
             <a href="index.html">Beranda</a>
             <a href="layanan.html">Ajukan Layanan</a>
             <a href="riwayat.html">Riwayat</a>
         </p>
-        <p&copy; 2026 SILA - Dibuat untuk Praktikum Perancangan Web> - Sistem Informasi Layanan Akademik</p>
-        <p>platform digital untuk pengajuan layanan akademik mahasiswa</p>
+        <p>&copy; 2026 SILA - Dibuat untuk tugas pemrograman web</em></p>
+    </footer>
+    <!--akhir footer -->
 
 
-       </footer>
+
+</body>
+
+</html>
