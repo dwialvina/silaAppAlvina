@@ -1,50 +1,129 @@
 <!DOCTYPE html>
-<html lang="en">
-
-
+<html lang="id">
+ 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SILA - Sistem Informasi Layanan Akademik</title>
-    <link rel="stylesheet" href="css/style.css">
+    <title>Riwayat Pengajuan — SILA</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
-
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
+ 
 <body>
-    <!-- awal header -->
-    <header>
-        <h1>🎓SILA</h1>
-        <P>Sistem Informasi Layanan Akademik</P>
-        <nav>
-            <a href="index.html">Beranda</a>
-            <a href="layanan.html">Ajukan Layanan</a>
-            <a href="riwayat.html">Riwayat</a>
-        </nav>
+ 
+    <!-- HEADER & NAVIGASI -->
+    <header class="navbar">
+        <div class="container navbar-inner">
+            <a href="index.html" class="logo">🎓 SILA</a>
+            <nav>
+                <a href="index.html" class="active">Beranda</a>
+                <a href="layanan.html">Ajukan Layanan</a>
+                <a href="riwayat.html">Riwayat</a>
+            </nav>
+        </div>
     </header>
-    <hr>
-    <!-- akhir header -->
-
-    <!-- awal main -->
+ 
     <main>
-        <h2>Menu riwayat - </h2>
+        <section class="section">
+            <div class="container">
+                <h1>Riwayat Pengajuan</h1>
+                <p class="section-desc"><em>Daftar pengajuan layanan akademik yang telah Anda telah buat</em></p>
+
+                <table class="data-table">
+                    <caption>Data Pengajuan Layanan Akademik</caption>
+                    <!-- no, nama, nim, layanan, tanggal, status -->
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Nama</th>
+                            <th>NIM</th>
+                            <th>Layanan</th>
+                            <th>Tanggal</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <!-- isi data -->
+                    <body>
+                        <tr>
+                            <td>1</td>
+                            <td>Johanes</td>
+                            <td>24112128</td>
+                            <td>CAK</td>
+                            <td>22 Mei 2026</td>
+                            <td>Selesai</td>
+                        </tr>
+
+                        <tr>
+                            <td>2</td>
+                            <td>Siti nurhaliza</td>
+                            <td>24126567</td>
+                            <td>SAK</td>
+                            <td>20 Februari 2026</td>
+                            <td>Masih diproses</td>
+                        </tr>
+
+                        <tr>
+                            <td>3</td>
+                            <td>Tasya Naila</td>
+                            <td>12345568</td>
+                            <td>CAK</td>
+                            <td>22 Februari 2026</td>
+                            <td>diproses</td>
+                        </tr>
+
+                        <tr>
+                            <td>4</td>
+                            <td>Rahma</td>
+                            <td>12345568</td>
+                            <td>PDA</td>
+                            <td>25 Februari 2026</td>
+                            <td>diproses</td>
+                        </tr>
+
+                        
+                        <tr>
+                            <td>5</td>
+                            <td>Zaskia</td>
+                            <td>12345568</td>
+                            <td>CAK</td>
+                            <td>28 Februari 2026</td>
+                            <td>diproses</td>
+                        </tr>
 
 
+                    </body>
+
+                </table>
+        
+
+            </div>
+        </section>
     </main>
-    <!-- akhir main -->
-
-    <!-- awal footer -->
-    <footer>
-        <p>SILA</b> - Sistem Informasi Layanan Akademik</p>
-        <p><b>platform digital untuk pengajuan layanan akademik mahasiswa</b></p>
-        <p>
-            <a href="index.html">Beranda</a>
-            <a href="layanan.html">Ajukan Layanan</a>
-            <a href="riwayat.html">Riwayat</a>
-        </p>
-        <p&copy; 2026 SILA - Dibuat untuk Praktikum Perancangan Web> - Sistem Informasi Layanan Akademik</p>
-            <p>platform digital untuk pengajuan layanan akademik mahasiswa</p>
-
-
+ 
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div>
+                <strong>🎓 SILA</strong>
+                <p>Platform digital untuk pengajuan layanan akademik mahasiswa.</p>
+            </div>
+            <div>
+                <h4>Navigasi</h4>
+                <a href="index.html">Beranda</a>
+                <a href="layanan.html">Ajukan Layanan</a>
+                <a href="riwayat.html">Riwayat</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 SILA — Dibuat untuk tugas Pemrograman Web</p>
+            </div>
+        </div>
     </footer>
+ 
+</body>
+ 
+</html>
+ 
